@@ -1,4 +1,4 @@
-# Track D: Defense and Detection Validation
+# Defense and Detection Validation of a Server
 
 A small detection pipeline that watches a target machine (VM1) from an independent monitor (VM3), matches captured traffic and Windows events against five attack signatures (`detector.py`), and hands the filtered event evidence to a local LLM (`analyst.py`) for a plain-text read. Built and tested against a deliberately vulnerable target in both an unhardened and a hardened configuration.
 
