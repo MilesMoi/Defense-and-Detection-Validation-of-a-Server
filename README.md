@@ -64,10 +64,3 @@ Repeat per attack, per hardening state, per trial — see the final report's Met
 ## Reproducing the before/after comparison
 
 Run the full attack set against VM1 in its default (unhardened) state, capture and run `analyze.ps1` for each, then apply the hardening changes documented in `docs/setup-vm1-target.md`, snapshot, and repeat. Compare `alerts_*.csv` and `ai_*.json` across the two states — see the final report (Section 5, Figure 3) for the results from this project's own runs.
-
-## Limitations and lessons learned
-
-- `detector.py`'s rules are tuned to this lab (`COLLECTOR_NAME`, `COLLECTOR_IP`, `NORMAL_SOURCES`, thresholds like `SCAN_PORTS`/`FAIL_COUNT`) — reusing it elsewhere means re-tuning those constants, not just re-running it.
-- Most near-misses during this project traced back to an audit subcategory not actually being enabled on VM1, not a flaw in the detection logic — confirm `auditpol /get /category:*` shows what you expect before trusting a quiet result.
-- Password-spraying and RDP-brute-force variants were not exercised; detection performance against them is unknown.
-- NLA (Network Level Authentication) was left off throughout and is untested.
