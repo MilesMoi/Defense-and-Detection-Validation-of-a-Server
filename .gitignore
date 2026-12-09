@@ -1,0 +1,25 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+ 
+# Captures and logs — can be large and may contain real IPs/traffic
+*.pcap
+*.pcapng
+*.evtx
+ 
+# Local output / scoring data
+*.db
+*.sqlite
+*.sqlite3
+output/
+results/
+ 
+# OS / editor noise
+.DS_Store
+.vscode/
+*.log
+ 
