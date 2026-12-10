@@ -8,7 +8,6 @@ venv/
  
 # Captures and logs — can be large and may contain real IPs/traffic
 *.pcap
-*.pcapng
 *.evtx
  
 # Local output / scoring data
@@ -16,7 +15,6 @@ venv/
 *.sqlite
 *.sqlite3
 output/
-results/
  
 # OS / editor noise
 .DS_Store
