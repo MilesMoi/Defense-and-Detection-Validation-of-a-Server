@@ -1,0 +1,6 @@
+time_utc,rule,source,from,target,confidence,evidence
+2026-12-10 01:45:50,log clearing,log,,VM1,normal,event 1102 (Security log cleared)
+2026-12-10 01:46:58,weak-password login (many failures),log,10.10.10.20,VM1,normal,5 failed logons (4625) for jdoe in 60 seconds
+2026-12-10 01:46:58,weak-password login (success after failures),log,10.10.10.20,VM1,normal,logon (4624) for jdoe after 6 failures
+2026-12-10 01:46:58,share access,log,10.10.10.20,VM1,normal,jdoe opened \\*\IPC$ (event 5140)
+2026-12-10 01:46:58,lateral movement,log,10.10.10.20,VM1,normal,network logon for jdoe then administrative share \\*\IPC$
